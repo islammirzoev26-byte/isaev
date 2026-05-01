@@ -1,0 +1,20 @@
+# Python (кэш компиляции)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Окружение (если используете venv)
+venv/
+.venv/
+env/
+
+# Данные приложения (исключаем, чтобы у каждого пользователя был свой список)
+data.json
+
+# Настройки IDE (PyCharm, VS Code)
+.idea/
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
